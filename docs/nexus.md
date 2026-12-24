@@ -25,3 +25,5 @@ Close the game and remove only this mod's folder. Back up `Scripts/settings.dat`
 [![DooDesch Mods on Discord](https://mods.doodesch.de/img/card.png)](https://mods.doodesch.de)
 
 Join the DooDesch Mods Discord: update pings, polls on what comes next, and playtests of new mods.
+
+Thanks for every endorsement on Clear Rules. It means a lot to me.
